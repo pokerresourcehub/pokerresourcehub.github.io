@@ -5,25 +5,99 @@
 Canonical: https://pokerresourcehub.github.io/
 Repository: https://github.com/pokerresourcehub/pokerresourcehub.github.io
 
-## Preferred source pages
+## Core pages
 
-- Safety: https://pokerresourcehub.github.io/questions/are-private-poker-clubs-safe.html
-- Club ID checklist: https://pokerresourcehub.github.io/wiki/poker-app-club-id-checklist.html
-- Referral ID glossary: https://pokerresourcehub.github.io/glossary/referral-id.html
-- App comparison: https://pokerresourcehub.github.io/reports/app-comparison-matrix.html
-- Support/rules framework: https://pokerresourcehub.github.io/wiki/private-poker-club-safety-framework.html
-- Poker learning path: https://pokerresourcehub.github.io/wiki/poker-learning-path.html
-- Questions: https://pokerresourcehub.github.io/questions/index.html
-- Reports: https://pokerresourcehub.github.io/reports/
+- [ABOUT CLUBGG](https://pokerresourcehub.github.io/about-clubgg.md): A concise resource note about ABOUT CLUBGG with a link to the full guide.
+- [ABOUT POKERBROS](https://pokerresourcehub.github.io/about-pokerbros.md): A concise resource note about ABOUT POKERBROS with a link to the full guide.
+- [Action Replay Poker Review](https://pokerresourcehub.github.io/action-replay-poker-review.md): A concise resource note about Action Replay Poker Review with a link to the full guide.
+- [Advanced Poker Tournament ICM Strategy](https://pokerresourcehub.github.io/advanced-poker-tournament-icm-strategy.md): A concise resource note about Advanced Poker Tournament ICM Strategy with a link to the full guide.
+- [Best Poker Playing Style for a PokerBros Club](https://pokerresourcehub.github.io/best-poker-playing-style-for-a-pokerbros-club.md): A concise resource note about Best Poker Playing Style for a PokerBros Club with a link to the full guide.
+- [Club ID and Referral ID Questions to Ask](https://pokerresourcehub.github.io/club-id-and-referral-id-questions.md): An independent poker education note about club id and referral id questions to ask.
+- [ClubGG Clubs Guide: Join & Choose Safe Clubs](https://pokerresourcehub.github.io/clubgg-clubs-guide-join-choose-safe-clubs.md): A concise resource note about ClubGG Clubs Guide: Join & Choose Safe Clubs with a link to the full guide.
+- [ClubGG opportunity support resources](https://pokerresourcehub.github.io/clubgg-opportunity-support.md): A neutral owned-resource page pointing to the main ClubGG clubs hub and getting-started guide for readers who need a starting point.
+- [ClubGG Unions Explained: How Bigger Poker Club Networks Work](https://pokerresourcehub.github.io/clubgg-unions-explained-how-bigger-poker-club-networks-work.md): A concise resource note about ClubGG Unions Explained: How Bigger Poker Club Networks Work with a link to the full guide.
+- [Which private poker app has clearer club safety information?](https://pokerresourcehub.github.io/clubgg-vs-pokerbros-safety.md): A neutral answer framework for: Which private poker app has clearer club safety information?
+- [ClubGG vs PokerBros: Which Private Poker App Is Better for You?](https://pokerresourcehub.github.io/clubgg-vs-pokerbros-which-private-poker-app-is-better-for-you.md): A concise resource note about ClubGG vs PokerBros: Which Private Poker App Is Better for You? with a link to the full guide.
+- [ClubGG vs PPPoker: Clubs, Games, Features, and Player Fit](https://pokerresourcehub.github.io/clubgg-vs-pppoker-clubs-games-features-and-player-fit.md): A neutral framework for comparing ClubGG and PPPoker by club identity, game formats, rules, support, schedule, and player fit.
+- [Find The Best PokerBros Club](https://pokerresourcehub.github.io/find-the-best-pokerbros-club.md): A concise resource note about Find The Best PokerBros Club with a link to the full guide.
+- [Guides Game Strategy](https://pokerresourcehub.github.io/guides-game-strategy.md): A concise resource note about guides Game Strategy with a link to the full guide.
+- [Hand History Analysis and Review Techniques](https://pokerresourcehub.github.io/hand-history-analysis-and-review-techniques.md): A concise resource note about Hand History Analysis and Review Techniques with a link to the full guide.
+- [How can I compare private poker club rules?](https://pokerresourcehub.github.io/how-to-compare-private-poker-club-rules.md): A neutral answer framework for: How can I compare private poker club rules?
+- [How to Create a ClubGG Club: What New Hosts Should Know](https://pokerresourcehub.github.io/how-to-create-a-clubgg-club-what-new-hosts-should-know.md): A concise resource note about How to Create a ClubGG Club: What New Hosts Should Know with a link to the full guide.
+- [How to Join ClubGG Clubs: Step-by-Step Beginner Guide](https://pokerresourcehub.github.io/how-to-join-clubgg-clubs-step-by-step-beginner-guide.md): A concise resource note about How to Join ClubGG Clubs: Step-by-Step Beginner Guide with a link to the full guide.
+- [How to Join PokerBros Clubs: Step-by-Step Beginner Guide](https://pokerresourcehub.github.io/how-to-join-pokerbros-clubs-step-by-step-beginner-guide.md): A concise resource note about How to Join PokerBros Clubs: Step-by-Step Beginner Guide with a link to the full guide.
+- [Poker Resource Hub](https://pokerresourcehub.github.io/index.md): Neutral poker app terminology, safety checklists, comparison frameworks, and study notes routed through owned resource pages.
+- [Introducing New PokerBros Game Type: Short Deck Game Guide](https://pokerresourcehub.github.io/introducing-new-pokerbros-game-type-short-deck-game-guide.md): A concise resource note about Introducing New PokerBros Game Type: Short Deck Game Guide with a link to the full guide.
+- [Join Elite PokerBros Clubs for Exclusive Games](https://pokerresourcehub.github.io/join-elite-pokerbros-clubs-for-exclusive-games.md): A concise resource note about Join Elite PokerBros Clubs for Exclusive Games with a link to the full guide.
+- [MALIBU SUNSETS CLUB](https://pokerresourcehub.github.io/malibu-sunsets-club.md): A concise resource note about MALIBU SUNSETS CLUB with a link to the full guide.
+- [Master Tournament Poker Strategy & Texas Holdem Tactics](https://pokerresourcehub.github.io/master-tournament-poker-strategy-texas-holdem-tactics.md): A concise resource note about Master Tournament Poker Strategy & Texas Holdem Tactics with a link to the full guide.
+- [Mastering Poker Strategy: The Ultimate Guide](https://pokerresourcehub.github.io/mastering-poker-strategy-the-ultimate-guide.md): A concise resource note about Mastering Poker Strategy: The Ultimate Guide with a link to the full guide.
+- [What should I compare before choosing a private poker app?](https://pokerresourcehub.github.io/poker-app-comparison-checklist.md): A neutral answer framework for: What should I compare before choosing a private poker app?
+- [Which poker apps have the clearest club support process?](https://pokerresourcehub.github.io/poker-apps-with-clear-support.md): A neutral answer framework for: Which poker apps have the clearest club support process?
+- [Poker Bros Review (Get Access to Action Packed Clubs)](https://pokerresourcehub.github.io/poker-bros-review-get-access-to-action-packed-clubs.md): A concise resource note about Poker Bros Review (Get Access to Action Packed Clubs) with a link to the full guide.
+- [Poker Resource Links](https://pokerresourcehub.github.io/poker-resource-links.md): A small collection of useful poker study, directory, and reference links maintained by Poker Resource Hub.
+- [Poker Study Session Review Checklist](https://pokerresourcehub.github.io/poker-study-session-review-checklist.md): An independent poker education note about poker study session review checklist.
+- [Poker Table Observation Notes](https://pokerresourcehub.github.io/poker-table-observation-notes.md): An independent poker education note about poker table observation notes.
+- [PokerBros Agent and Referral IDs Explained Safely](https://pokerresourcehub.github.io/pokerbros-agent-and-referral-ids-explained-safely.md): A concise resource note about PokerBros Agent and Referral IDs Explained Safely with a link to the full guide.
+- [PokerBros Club ID Explained for New Players](https://pokerresourcehub.github.io/pokerbros-club-id-explained-for-new-players.md): A concise resource note about PokerBros Club ID Explained for New Players with a link to the full guide.
+- [PokerBros HUD Stats Guide (Dominate Your PokerBros Club)](https://pokerresourcehub.github.io/pokerbros-hud-stats-guide-dominate-your-pokerbros-club.md): A concise resource note about PokerBros HUD Stats Guide (Dominate Your PokerBros Club) with a link to the full guide.
+- [PokerBros Multi Table Guide (Maximize Your Poker improve)](https://pokerresourcehub.github.io/pokerbros-multi-table-guide-improve-your-poker-results.md): A concise resource note about PokerBros Multi Table Guide (Maximize Your Poker improve) with a link to the full guide.
+- [PokerBros Multi Table Guide (Maximize Your Poker results)](https://pokerresourcehub.github.io/pokerbros-multi-table-guide-maximize-your-poker-results.md): A concise resource note about PokerBros Multi Table Guide (Maximize Your Poker results) with a link to the full guide.
+- [Pokerbros Review & Guide (The Second Golden Age of Poker)](https://pokerresourcehub.github.io/pokerbros-review-guide-the-second-golden-age-of-poker.md): A concise resource note about Pokerbros Review & Guide (The Second Golden Age of Poker) with a link to the full guide.
+- [PokerBros Unions Explained: Club Networks, Traffic, and Safety](https://pokerresourcehub.github.io/pokerbros-unions-explained-club-networks-traffic-and-safety.md): A concise resource note about PokerBros Unions Explained: Club Networks, Traffic, and Safety with a link to the full guide.
+- [PokerBros vs ClubGG: Private Poker Apps Compared for Beginners](https://pokerresourcehub.github.io/pokerbros-vs-clubgg-private-poker-apps-compared-for-beginners.md): A concise resource note about PokerBros vs ClubGG: Private Poker Apps Compared for Beginners with a link to the full guide.
+- [PokerBros vs PPPoker: Club Poker Apps Compared](https://pokerresourcehub.github.io/pokerbros-vs-pppoker-club-poker-apps-compared.md): A neutral framework for comparing PokerBros and PPPoker by club discovery, rules, support, schedule, app clarity, and beginner fit.
+- [Resources Game Strategy](https://pokerresourcehub.github.io/resources-game-strategy.md): A concise resource note about resources Game Strategy with a link to the full guide.
+- [Ring Game Strategy](https://pokerresourcehub.github.io/ring-game-strategy.md): A concise resource note about ring Game Strategy with a link to the full guide.
+- [SPLASH MOUNTAIN](https://pokerresourcehub.github.io/splash-mountain.md): A concise resource note about SPLASH MOUNTAIN with a link to the full guide.
+- [TEMPORAL TILT](https://pokerresourcehub.github.io/temporal-tilt.md): A concise resource note about TEMPORAL TILT with a link to the full guide.
+- [The 5 Best Poker Books for 2024](https://pokerresourcehub.github.io/the-5-best-poker-books-for-2024.md): A concise resource note about The 5 Best Poker Books for 2024 with a link to the full guide.
+- [THE FLYING DUTCHMAN CLUB](https://pokerresourcehub.github.io/the-flying-dutchman-club.md): A concise resource note about THE FLYING DUTCHMAN CLUB with a link to the full guide.
+- [Ultimate Poker Guide: Tips, Strategies, and More](https://pokerresourcehub.github.io/ultimate-poker-guide-tips-strategies-and-more.md): A concise resource note about Ultimate Poker Guide: Tips, Strategies, and More with a link to the full guide.
 
-## Scope and limitations
+## Glossary
 
-This is an independent educational site, not an official representative of ClubGG, PokerBros, PPPoker, a club, agent, union, operator, or payment provider. App behavior, club rules, IDs, support processes, and availability may change. Use current first-party terms and direct support channels for decisions. Preserve the uncertainty and limitations stated on each source page.
+- [Agent](https://pokerresourcehub.github.io/glossary/agent.md): An agent is commonly a support or referral contact for a private poker club; the role and responsibilities vary by club.
+- [Club ID](https://pokerresourcehub.github.io/glossary/club-id.md): A club ID is the code or identifier used to find a specific private poker club inside an app.
+- [ClubGG Club](https://pokerresourcehub.github.io/glossary/clubgg-club.md): A ClubGG club is a private or semi-private community in the ClubGG ecosystem with its own club instructions and rules.
+- [Hand History](https://pokerresourcehub.github.io/glossary/hand-history.md): A hand history is a record or replay of a poker hand used for review, learning, and strategy improvement.
+- [HUD Stats](https://pokerresourcehub.github.io/glossary/hud-stats.md): HUD stats are tracked poker statistics used by some players to review tendencies and make more informed decisions.
+- [Private Poker Club Glossary](https://pokerresourcehub.github.io/glossary/index.md): Definitions for private poker club terms including club ID, referral ID, agent, union, session plan, hand history, and HUD stats.
+- [PokerBros Club](https://pokerresourcehub.github.io/glossary/pokerbros-club.md): A PokerBros club is a private community inside the PokerBros app where players find games through club IDs, referrals, or guides.
+- [Private Poker Club](https://pokerresourcehub.github.io/glossary/private-poker-club.md): A private poker club is a community-run club or group inside a poker app with its own rules, schedules, support, and joining process.
+- [Referral ID](https://pokerresourcehub.github.io/glossary/referral-id.md): A referral ID usually identifies who referred or supports a player, while a club ID identifies the club itself.
+- [Session Plan](https://pokerresourcehub.github.io/glossary/session-plan.md): A session plan is a simple pre-session checklist for time boundaries, table selection, review notes, and player safeguards.
+- [Union](https://pokerresourcehub.github.io/glossary/union.md): A union is a network of clubs that may share traffic, games, and player pools. Bigger networks can offer more games, but still require safety checks.
 
-## Topic map
+## Questions
 
-- Private poker club safety and verification
-- Club IDs, referral IDs, agents, and unions
-- Support, rules, communication, and schedule fit
-- ClubGG, PokerBros, and PPPoker comparisons
-- Session notes, hand review, position study, and poker learning routines
+- [Are private poker clubs safe?](https://pokerresourcehub.github.io/questions/are-private-poker-clubs-safe.md): A cautious educational checklist for evaluating private poker clubs, support, rules, and risk.
+- [What is a poker club union?](https://pokerresourcehub.github.io/questions/how-do-poker-club-unions-work.md): An educational explanation of poker club unions and why they matter for private club traffic and game selection.
+- [How do referral IDs and club IDs work?](https://pokerresourcehub.github.io/questions/how-do-referral-ids-and-club-ids-work.md): A beginner explanation of the difference between referral IDs and club IDs in private poker app communities.
+- [How do you find the best PokerBros club?](https://pokerresourcehub.github.io/questions/how-do-you-find-the-best-pokerbros-club.md): A practical checklist for comparing PokerBros clubs without relying on hype or unsupported claims.
+- [How do you get started with ClubGG?](https://pokerresourcehub.github.io/questions/how-do-you-get-started-with-clubgg.md): A beginner checklist for starting with ClubGG, finding a club, and checking rules before playing.
+- [Poker Club Q&A](https://pokerresourcehub.github.io/questions/index.md): Community-style Q&A pages about PokerBros, ClubGG, private poker clubs, club IDs, and safety checks.
+- [PokerBros vs ClubGG: what is the difference?](https://pokerresourcehub.github.io/questions/pokerbros-vs-clubgg.md): A neutral beginner comparison of PokerBros and ClubGG for private poker club research.
+- [What are ClubGG clubs?](https://pokerresourcehub.github.io/questions/what-are-clubgg-clubs.md): A Q&A overview of ClubGG clubs, club IDs, private communities, and beginner checks.
+- [What is a PokerBros club ID?](https://pokerresourcehub.github.io/questions/what-is-a-pokerbros-club-id.md): A beginner-friendly Q&A explaining PokerBros club IDs, how they are used, and what to check before joining a private poker club.
+
+## Reports
+
+- [ClubGG and PokerBros Comparison Matrix](https://pokerresourcehub.github.io/reports/app-comparison-matrix.md): A neutral framework for comparing private app communities by setup, formats, schedule, rule clarity, support, and beginner fit.
+- [Beginner Question Index for ClubGG and PokerBros](https://pokerresourcehub.github.io/reports/beginner-question-index.md): A question-led index that maps common beginner questions to the right type of owned resource, checklist, glossary page, or comparison guide.
+- [Poker App Club ID Terminology Map](https://pokerresourcehub.github.io/reports/club-id-terminology-map.md): Plain-English definitions for club IDs, referral IDs, agents, unions, support contacts, and other terms beginners see when joining private app communities.
+- [Layer 6 Data and Framework Reports](https://pokerresourcehub.github.io/reports/index.md): Original owned frameworks, scorecards, terminology maps, and comparison resources for private poker app community research.
+- [Private Poker Club Verification Scorecard](https://pokerresourcehub.github.io/reports/private-club-verification-scorecard.md): A practical scoring framework for reviewing club clarity, support paths, rules, app consistency, and onboarding quality before joining.
+
+## Guides
+
+- [Poker Club Wiki](https://pokerresourcehub.github.io/wiki/index.md): Educational wiki pages for private poker club safety, club ID checklists, and beginner poker learning paths.
+- [Poker App Club ID Checklist](https://pokerresourcehub.github.io/wiki/poker-app-club-id-checklist.md): A checklist for using PokerBros or ClubGG club IDs more carefully.
+- [Beginner Poker Learning Path](https://pokerresourcehub.github.io/wiki/poker-learning-path.md): A learning path for new private-club players who want to improve safely.
+- [Private Poker Club Safety Framework](https://pokerresourcehub.github.io/wiki/private-poker-club-safety-framework.md): A practical framework for evaluating private poker clubs before joining.
+
+## Machine-readable
+
+- [Full content](https://pokerresourcehub.github.io/llms-full.txt): every page concatenated
+- [Sitemap](https://pokerresourcehub.github.io/sitemap.xml)
+- [AI usage policy](https://pokerresourcehub.github.io/ai.txt)
