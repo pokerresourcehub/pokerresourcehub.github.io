@@ -13,7 +13,7 @@ comparison Independent educational Q&A. Last updated 2026-07-09.
 
 - App experience and device setup.
 - Club discovery: IDs, referrals, guides, and onboarding instructions.
-- Game traffic, stakes, tournaments, and formats.
+- Game traffic, game levels, tournaments, and formats.
 - Support quality, rules, and careful review expectations.
 
 ## Best use of comparison guides

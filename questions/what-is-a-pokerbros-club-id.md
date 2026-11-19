@@ -13,12 +13,12 @@ pokerbros Independent educational Q&A. Last updated 2026-07-09.
 
 - A player opens the app, searches for a club ID, and requests to join the matching club.
 - The club operator or agent may then approve the request and explain rules, games, and schedule.
-- Different clubs can have different stakes, table formats, unions, and support standards.
+- Different clubs can have different game levels, table formats, unions, and support standards.
 
 ## Safety checklist
 
 - Confirm you are using the exact club ID from a trusted source.
-- Ask what games, rules, support channels, and withdrawal/payment policies apply before joining.
+- Ask what games, rules, support channels, and settlement policies apply before joining.
 - Avoid any group that promises guaranteed result or pressures you to play above your limits.
 - Use responsible session plan limits and follow local laws/platform rules.
 

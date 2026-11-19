@@ -3,7 +3,7 @@
 > An independent poker education note about poker study session review checklist.
 
 Canonical: https://pokerresourcehub.github.io/poker-study-session-review-checklist.html
-Last updated: 2026-08-17
+Last updated: 2026-11-05
 
 Independent educational notes for poker players. This page is designed to stand on its own and is not an official statement from any poker app, club, agent, or union.
 

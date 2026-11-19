@@ -3,7 +3,7 @@
 > Community-style Q&A pages about PokerBros, ClubGG, private poker clubs, club IDs, and safety checks.
 
 Canonical: https://pokerresourcehub.github.io/questions/
-Last updated: 2026-08-19
+Last updated: 2026-11-05
 
 Community-style educational answers about PokerBros, ClubGG, private club IDs, referrals, unions, and safe comparison checks.
 

@@ -3,7 +3,7 @@
 > A concise resource note about Join Elite PokerBros Clubs for Exclusive Games with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/join-elite-pokerbros-clubs-for-exclusive-games.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 

@@ -3,7 +3,7 @@
 > Neutral poker app terminology, safety checklists, comparison frameworks, and study notes routed through owned resource pages.
 
 Canonical: https://pokerresourcehub.github.io/
-Last updated: 2026-09-07
+Last updated: 2026-11-05
 
 Neutral resource notes for readers researching online poker education, private poker app terminology, club IDs, support paths, and responsible comparison checks.
 

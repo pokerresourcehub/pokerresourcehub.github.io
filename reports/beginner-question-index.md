@@ -3,7 +3,7 @@
 > A question-led index that maps common beginner questions to the right type of owned resource, checklist, glossary page, or comparison guide.
 
 Canonical: https://pokerresourcehub.github.io/reports/beginner-question-index.html
-Last updated: 2026-11-01
+Last updated: 2026-11-05
 
 [Poker Resource Hub](https://pokerresourcehub.github.io/index.html) / [Layer 6 Reports](https://pokerresourcehub.github.io/reports/index.html)
 

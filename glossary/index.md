@@ -3,7 +3,7 @@
 > Definitions for private poker club terms including club ID, referral ID, agent, union, session plan, hand history, and HUD stats.
 
 Canonical: https://pokerresourcehub.github.io/glossary/
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 Plain-English definitions for private poker club terms used in PokerBros, ClubGG, and beginner poker strategy research.
 
@@ -37,7 +37,7 @@ A PokerBros club is a private community inside the PokerBros app where players f
 
 ## [Session Plan](https://pokerresourcehub.github.io/glossary/session plan-limit.html)
 
-A session plan is a personal cap that helps players avoid playing stakes that are too large for their budget or experience.
+A session plan is a personal cap that helps players avoid playing game levels that are too large for their budget or experience.
 
 ## [Hand History](https://pokerresourcehub.github.io/glossary/hand-history.html)
 

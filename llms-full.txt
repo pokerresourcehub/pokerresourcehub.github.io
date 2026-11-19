@@ -1,7 +1,7 @@
 # Poker Resource Hub - full content
 
 > Independent educational resource for private poker-club questions, app comparisons, safety checklists, club IDs, support/rules, and poker study workflows.
-Generated: 2026-11-05
+Generated: 2026-11-18
 
 ---
 <!-- source: https://pokerresourcehub.github.io/about-clubgg.html -->
@@ -10,7 +10,7 @@ Generated: 2026-11-05
 > A concise resource note about ABOUT CLUBGG with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/about-clubgg.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on ClubGG Clubs.
 
@@ -36,7 +36,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about ABOUT POKERBROS with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/about-pokerbros.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -62,7 +62,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about Action Replay Poker Review with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/action-replay-poker-review.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -88,7 +88,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about Advanced Poker Tournament ICM Strategy with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/advanced-poker-tournament-icm-strategy.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -114,7 +114,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about Best Poker Playing Style for a PokerBros Club with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/best-poker-playing-style-for-a-pokerbros-club.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -140,7 +140,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > An independent poker education note about club id and referral id questions to ask.
 
 Canonical: https://pokerresourcehub.github.io/club-id-and-referral-id-questions.html
-Last updated: 2026-08-26
+Last updated: 2026-11-05
 
 Independent educational notes for poker players. This page is designed to stand on its own and is not an official statement from any poker app, club, agent, or union.
 
@@ -193,7 +193,7 @@ These notes are educational only. Check applicable laws, platform rules, and cur
 > A concise resource note about ClubGG Clubs Guide: Join & Choose Safe Clubs with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/clubgg-clubs-guide-join-choose-safe-clubs.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on ClubGG Clubs.
 
@@ -219,7 +219,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A neutral owned-resource page pointing to the main ClubGG clubs hub and getting-started guide for readers who need a starting point.
 
 Canonical: https://pokerresourcehub.github.io/clubgg-opportunity-support.html
-Last updated: 2026-09-22
+Last updated: 2026-11-05
 
 [Home](https://pokerresourcehub.github.io/index.html) · [Safety framework](https://pokerresourcehub.github.io/wiki/private-poker-club-safety-framework.html) · [Club ID checklist](https://pokerresourcehub.github.io/wiki/poker-app-club-id-checklist.html)
 
@@ -242,7 +242,7 @@ Everything else on this hub is a neutral checklist or explainer. Treat the two p
 > A concise resource note about ClubGG Unions Explained: How Bigger Poker Club Networks Work with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/clubgg-unions-explained-how-bigger-poker-club-networks-work.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on ClubGG Clubs.
 
@@ -331,7 +331,7 @@ Pause, save the conflicting sources, ask the relevant support contact for clarif
 > A concise resource note about ClubGG vs PokerBros: Which Private Poker App Is Better for You? with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/clubgg-vs-pokerbros-which-private-poker-app-is-better-for-you.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on ClubGG Clubs.
 
@@ -435,7 +435,7 @@ The full independent guide expands the categories and examples: [ClubGG vs PPPok
 > A concise resource note about Find The Best PokerBros Club with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/find-the-best-pokerbros-club.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -909,7 +909,7 @@ Pages in this hub are intended to support that slower, clearer process. They sho
 > Definitions for private poker club terms including club ID, referral ID, agent, union, session plan, hand history, and HUD stats.
 
 Canonical: https://pokerresourcehub.github.io/glossary/
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 Plain-English definitions for private poker club terms used in PokerBros, ClubGG, and beginner poker strategy research.
 
@@ -943,7 +943,7 @@ A PokerBros club is a private community inside the PokerBros app where players f
 
 ## [Session Plan](https://pokerresourcehub.github.io/glossary/session plan-limit.html)
 
-A session plan is a personal cap that helps players avoid playing stakes that are too large for their budget or experience.
+A session plan is a personal cap that helps players avoid playing game levels that are too large for their budget or experience.
 
 ## [Hand History](https://pokerresourcehub.github.io/glossary/hand-history.html)
 
@@ -1397,7 +1397,7 @@ Pages in this hub are intended to support that slower, clearer process. They sho
 > A concise resource note about guides Game Strategy with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/guides-game-strategy.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -1423,7 +1423,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about Hand History Analysis and Review Techniques with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/hand-history-analysis-and-review-techniques.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -1512,7 +1512,7 @@ Pause, save the conflicting sources, ask the relevant support contact for clarif
 > A concise resource note about How to Create a ClubGG Club: What New Hosts Should Know with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/how-to-create-a-clubgg-club-what-new-hosts-should-know.html
-Last updated: 2026-08-04
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on ClubGG Clubs.
 
@@ -1538,7 +1538,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about How to Join ClubGG Clubs: Step-by-Step Beginner Guide with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/how-to-join-clubgg-clubs-step-by-step-beginner-guide.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on ClubGG Clubs.
 
@@ -1564,7 +1564,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about How to Join PokerBros Clubs: Step-by-Step Beginner Guide with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/how-to-join-pokerbros-clubs-step-by-step-beginner-guide.html
-Last updated: 2026-07-31
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -1590,7 +1590,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > Neutral poker app terminology, safety checklists, comparison frameworks, and study notes routed through owned resource pages.
 
 Canonical: https://pokerresourcehub.github.io/
-Last updated: 2026-09-07
+Last updated: 2026-11-05
 
 Neutral resource notes for readers researching online poker education, private poker app terminology, club IDs, support paths, and responsible comparison checks.
 
@@ -1653,7 +1653,7 @@ These notes are educational citations. They do not promise results, provide lega
 > A concise resource note about Introducing New PokerBros Game Type: Short Deck Game Guide with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/introducing-new-pokerbros-game-type-short-deck-game-guide.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -1679,7 +1679,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about Join Elite PokerBros Clubs for Exclusive Games with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/join-elite-pokerbros-clubs-for-exclusive-games.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -1705,13 +1705,13 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about MALIBU SUNSETS CLUB with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/malibu-sunsets-club.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
 ## Quick overview
 
-MALIBU SUNSETS CLUB ID: 1695011REF ID: 2772166 UNION 40,000+ PLAYER POOL 24/7 GAMES 20+ TABLES GAMES AVAILABLE NO LIMIT HOLDEM MIN STAKES: $0.10/$0.20 MAX STAKES: $5.00/$10.00 POT LIMIT OMAHA MIN STAKES: $0.20/$0.40 MAX STAKES: $10.00/$20.00 OPEN FACE CHINESE MIN BET: $1 MAX BET: $20 TOURNAMENTS AVAILABLE NO LIMIT HOLDEMTOURNAMENTS MIN PRIZE: $2,000 GUARANTEED MAX PRIZE: [&hellip;]
+MALIBU SUNSETS CLUB · ID: 1695011 · REF ID: 2772166 · UNION · 40,000+ PLAYER POOL · 24/7 GAMES · 20+ TABLES · GAMES: NO LIMIT HOLDEM, POT LIMIT OMAHA, OPEN FACE CHINESE · TOURNAMENTS AVAILABLE.
 
 ## What to check before acting
 
@@ -1731,7 +1731,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about Master Tournament Poker Strategy & Texas Holdem Tactics with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/master-tournament-poker-strategy-texas-holdem-tactics.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -1757,7 +1757,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about Mastering Poker Strategy: The Ultimate Guide with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/mastering-poker-strategy-the-ultimate-guide.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -1909,7 +1909,7 @@ Pause, save the conflicting sources, ask the relevant support contact for clarif
 > A concise resource note about Poker Bros Review (Get Access to Action Packed Clubs) with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/poker-bros-review-get-access-to-action-packed-clubs.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -1935,7 +1935,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A small collection of useful poker study, directory, and reference links maintained by Poker Resource Hub.
 
 Canonical: https://pokerresourcehub.github.io/poker-resource-links.html
-Last updated: 2026-08-06
+Last updated: 2026-11-05
 
 This page is a small, manually maintained list of poker study, reference, and directory resources. It is intended as a low-key resource page, not a ranking list or endorsement page.
 
@@ -1969,7 +1969,7 @@ Last updated: 2026-07-30. This page is informational only and does not promise o
 > An independent poker education note about poker study session review checklist.
 
 Canonical: https://pokerresourcehub.github.io/poker-study-session-review-checklist.html
-Last updated: 2026-08-17
+Last updated: 2026-11-05
 
 Independent educational notes for poker players. This page is designed to stand on its own and is not an official statement from any poker app, club, agent, or union.
 
@@ -2022,7 +2022,7 @@ These notes are educational only. Check applicable laws, platform rules, and cur
 > An independent poker education note about poker table observation notes.
 
 Canonical: https://pokerresourcehub.github.io/poker-table-observation-notes.html
-Last updated: 2026-08-26
+Last updated: 2026-11-05
 
 Independent educational notes for poker players. This page is designed to stand on its own and is not an official statement from any poker app, club, agent, or union.
 
@@ -2075,7 +2075,7 @@ These notes are educational only. Check applicable laws, platform rules, and cur
 > A concise resource note about PokerBros Agent and Referral IDs Explained Safely with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/pokerbros-agent-and-referral-ids-explained-safely.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -2103,7 +2103,7 @@ For a neutral owned framework, see the [Club ID and referral ID terminology map]
 > A concise resource note about PokerBros Club ID Explained for New Players with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/pokerbros-club-id-explained-for-new-players.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -2131,7 +2131,7 @@ For a neutral owned framework, see the [Club ID terminology map](https://pokerre
 > A concise resource note about PokerBros HUD Stats Guide (Dominate Your PokerBros Club) with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/pokerbros-hud-stats-guide-dominate-your-pokerbros-club.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -2157,7 +2157,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about PokerBros Multi Table Guide (Maximize Your Poker improve) with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/pokerbros-multi-table-guide-maximize-your-poker-improve.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -2183,7 +2183,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about PokerBros Multi Table Guide (Maximize Your Poker results) with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/pokerbros-multi-table-guide-maximize-your-poker-results.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -2209,7 +2209,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about Pokerbros Review & Guide (The Second Golden Age of Poker) with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/pokerbros-review-guide-the-second-golden-age-of-poker.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -2235,7 +2235,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about PokerBros Unions Explained: Club Networks, Traffic, and Safety with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/pokerbros-unions-explained-club-networks-traffic-and-safety.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -2263,7 +2263,7 @@ For a neutral owned framework, see the [Private club verification scorecard](htt
 > A concise resource note about PokerBros vs ClubGG: Private Poker Apps Compared for Beginners with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/pokerbros-vs-clubgg-private-poker-apps-compared-for-beginners.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -2370,8 +2370,8 @@ safety Independent educational Q&A. Last updated 2026-07-09.
 
 - Clear rules, game types, support channels, and dispute process.
 - Consistent community reputation and transparent joining instructions.
-- No unrealistic claims about result, soft games, or risk-free play.
-- Stakes and formats that match your experience level.
+- No unrealistic claims about result, soft games, or zero-risk play.
+- Game levels and formats that match your experience level.
 
 ## Personal risk controls
 
@@ -2464,7 +2464,7 @@ Last updated: 2026-07-09
 
 glossary Independent educational Q&A. Last updated 2026-07-09.
 
-**Short answer:** A poker club union is a network of multiple clubs that may share player pools, traffic, or game availability. For beginners, unions matter because they can affect how many tables are available, what stakes run, and how consistent the games feel.
+**Short answer:** A poker club union is a network of multiple clubs that may share player pools, traffic, or game availability. For beginners, unions matter because they can affect how many tables are available, what game levels run, and how consistent the games feel.
 
 ## Why unions matter
 
@@ -2475,7 +2475,7 @@ glossary Independent educational Q&A. Last updated 2026-07-09.
 ## Questions to ask
 
 - Which union or network is the club part of?
-- What games and stakes run consistently?
+- What games and game levels run consistently?
 - Who handles support and disputes?
 - Are rules and fees explained clearly?
 
@@ -2677,14 +2677,14 @@ Last updated: 2026-07-09
 
 pokerbros Independent educational Q&A. Last updated 2026-07-09.
 
-**Short answer:** The best PokerBros club for a player is usually the one with a clear game schedule, reliable support, transparent rules, healthy traffic, and stakes that match the player’s session plan. It is not automatically the biggest or loudest-promoted club.
+**Short answer:** The best PokerBros club for a player is usually the one with a clear game schedule, reliable support, transparent rules, healthy traffic, and game levels that match the player’s session plan. It is not automatically the biggest or loudest-promoted club.
 
 ## Comparison criteria
 
 - Traffic: are there enough games at the times you play?
 - Game mix: ring games, tournaments, short deck, PLO, or other preferred formats.
 - Support: clear responses, onboarding help, and documented rules.
-- Fit: stakes, pace, community tone, and risk tolerance.
+- Fit: game levels, pace, community tone, and risk tolerance.
 
 ## Red flags
 
@@ -2790,7 +2790,7 @@ clubgg Independent educational Q&A. Last updated 2026-07-19.
 
 - Do not join groups based only on hype or vague screenshots.
 - Do not ignore local laws, platform rules, or session boundary and player-safeguard limits.
-- Do not treat any private club as guaranteed results.
+- Do not treat any private club as a source of certain results.
 
 ## Source guide
 
@@ -2870,7 +2870,7 @@ For the host-side view, see [how to create a ClubGG club](https://clubggclubs.co
 > Community-style Q&A pages about PokerBros, ClubGG, private poker clubs, club IDs, and safety checks.
 
 Canonical: https://pokerresourcehub.github.io/questions/
-Last updated: 2026-08-19
+Last updated: 2026-11-05
 
 Community-style educational answers about PokerBros, ClubGG, private club IDs, referrals, unions, and safe comparison checks.
 
@@ -2908,7 +2908,7 @@ comparison Independent educational Q&A. Last updated 2026-07-09.
 
 - App experience and device setup.
 - Club discovery: IDs, referrals, guides, and onboarding instructions.
-- Game traffic, stakes, tournaments, and formats.
+- Game traffic, game levels, tournaments, and formats.
 - Support quality, rules, and careful review expectations.
 
 ## Best use of comparison guides
@@ -3111,12 +3111,12 @@ pokerbros Independent educational Q&A. Last updated 2026-07-09.
 
 - A player opens the app, searches for a club ID, and requests to join the matching club.
 - The club operator or agent may then approve the request and explain rules, games, and schedule.
-- Different clubs can have different stakes, table formats, unions, and support standards.
+- Different clubs can have different game levels, table formats, unions, and support standards.
 
 ## Safety checklist
 
 - Confirm you are using the exact club ID from a trusted source.
-- Ask what games, rules, support channels, and withdrawal/payment policies apply before joining.
+- Ask what games, rules, support channels, and settlement policies apply before joining.
 - Avoid any group that promises guaranteed result or pressures you to play above your limits.
 - Use responsible session plan limits and follow local laws/platform rules.
 
@@ -3258,7 +3258,7 @@ Best use: compare communities on observable details, not slogans or assumptions.
 > A question-led index that maps common beginner questions to the right type of owned resource, checklist, glossary page, or comparison guide.
 
 Canonical: https://pokerresourcehub.github.io/reports/beginner-question-index.html
-Last updated: 2026-11-01
+Last updated: 2026-11-05
 
 [Poker Resource Hub](https://pokerresourcehub.github.io/index.html) / [Layer 6 Reports](https://pokerresourcehub.github.io/reports/index.html)
 
@@ -3345,7 +3345,7 @@ Use this index as a routing tool. It is intentionally conservative and avoids su
 > Plain-English definitions for club IDs, referral IDs, agents, unions, support contacts, and other terms beginners see when joining private app communities.
 
 Canonical: https://pokerresourcehub.github.io/reports/club-id-terminology-map.html
-Last updated: 2026-08-20
+Last updated: 2026-11-05
 
 [Poker Resource Hub](https://pokerresourcehub.github.io/index.html) / [Layer 6 Reports](https://pokerresourcehub.github.io/reports/index.html)
 
@@ -3405,7 +3405,7 @@ Practical rule: treat every term as a clue to verify, not as a shortcut around v
 > Original owned frameworks, scorecards, terminology maps, and comparison resources for private poker app community research.
 
 Canonical: https://pokerresourcehub.github.io/reports/
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 [Poker Resource Hub](https://pokerresourcehub.github.io/index.html) / [Layer 6 Reports](https://pokerresourcehub.github.io/reports/index.html)
 
@@ -3513,7 +3513,7 @@ A new player receives a club ID from a resource page, a referral code from a con
 > A concise resource note about resources Game Strategy with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/resources-game-strategy.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -3539,7 +3539,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about ring Game Strategy with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/ring-game-strategy.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -3565,13 +3565,13 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about SPLASH MOUNTAIN with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/splash-mountain.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on ClubGG Clubs.
 
 ## Quick overview
 
-SPLASH MOUNTAIN CLUB ID: 267491REF ID: 1068-6260 UNION 20,000+ PLAYER POOL 24/7 GAMES 50+ TABLES GAMES AVAILABLE NO LIMIT HOLDEM MIN STAKES: 0.10/0.20 MAX STAKES: 5.00/10.00 POT LIMIT OMAHA MIN STAKES: 0.20/0.40 MAX STAKES: 10.00/20.00 OPEN FACE CHINESE MIN BET: 1 MAX BET: 20 JOIN NOW Message us on Telegram @pokerclubscore 1 Install the ClubGG [&hellip;]
+SPLASH MOUNTAIN · ID: 267491 · REF ID: 1068-6260 · UNION · 20,000+ PLAYER POOL · 24/7 GAMES · 50+ TABLES · GAMES: NO LIMIT HOLDEM, POT LIMIT OMAHA, OPEN FACE CHINESE · JOIN NOW: Message us on Telegram @pokerclubscore.
 
 ## What to check before acting
 
@@ -3591,13 +3591,13 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about TEMPORAL TILT with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/temporal-tilt.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on ClubGG Clubs.
 
 ## Quick overview
 
-SPLASH MOUNTAIN CLUB ID: 716535REF ID: 1068-6260 UNION 10,000+ PLAYER POOL 24/7 GAMES 40+ TABLES GAMES AVAILABLE NO LIMIT HOLDEM MIN STAKES: $0.10/$0.20 MAX STAKES: $5.00/$10.00 POT LIMIT OMAHA MIN STAKES: $0.20/$0.40 MAX STAKES: $10.00/$20.00 OPEN FACE CHINESE MIN BET: $1 MAX BET: $20 TOURNAMENTS AVAILABLE NO LIMIT HOLDEMTOURNAMENTS MIN PRIZE: $2,000 GUARANTEED MAX PRIZE: [&hellip;]
+TEMPORAL TILT · ID: 716535 · REF ID: 1068-6260 · UNION · 10,000+ PLAYER POOL · 24/7 GAMES · 40+ TABLES · GAMES: NO LIMIT HOLDEM, POT LIMIT OMAHA, OPEN FACE CHINESE · TOURNAMENTS AVAILABLE.
 
 ## What to check before acting
 
@@ -3617,7 +3617,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about The 5 Best Poker Books for 2024 with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/the-5-best-poker-books-for-2024.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -3643,13 +3643,13 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about THE FLYING DUTCHMAN CLUB with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/the-flying-dutchman-club.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
 ## Quick overview
 
-THE FLYING DUTCHMAN CLUB CLUB ID: 1621874REF ID: 2772166 UNION 45000+ Player Pool 24/7 Games 40+ TABLES GAMES AVAILABLE NO LIMIT HOLDEM MIN STAKES: 0.10/0.20 MAX STAKES: 10.00/20.00 POT LIMIT OMAHA MIN STAKES: 0.20/0.40 MAX STAKES: 25.00/50.00 OPEN FACE CHINESE MIN BET: 1 MAX BET: 20 TOURNAMENTS AVAILABLE NO LIMIT HOLDEMTOURNAMENTS MIN PRIZE: 2,000 GUARANTEED [&hellip;]
+THE FLYING DUTCHMAN CLUB · ID: 1621874 · REF ID: 2772166 · UNION · 45000+ PLAYER POOL · 24/7 GAMES · 40+ TABLES · GAMES: NO LIMIT HOLDEM, POT LIMIT OMAHA, OPEN FACE CHINESE · TOURNAMENTS AVAILABLE.
 
 ## What to check before acting
 
@@ -3669,7 +3669,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about Ultimate Poker Guide: Tips, Strategies, and More with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/ultimate-poker-guide-tips-strategies-and-more.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -3695,7 +3695,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > Educational wiki pages for private poker club safety, club ID checklists, and beginner poker learning paths.
 
 Canonical: https://pokerresourcehub.github.io/wiki/
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 Structured resource pages for private poker club safety, app club IDs, and beginner learning paths.
 
@@ -3917,7 +3917,7 @@ A practical framework for evaluating private poker clubs before joining.
 
 ## Evaluate the playing environment
 
-- Look for games and stakes that match your experience level.
+- Look for games and game levels that match your experience level.
 - Ask how disputes, technical problems, and support requests are handled.
 - Prefer communities that communicate rules clearly before you join.
 

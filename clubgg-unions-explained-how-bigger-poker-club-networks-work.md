@@ -3,7 +3,7 @@
 > A concise resource note about ClubGG Unions Explained: How Bigger Poker Club Networks Work with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/clubgg-unions-explained-how-bigger-poker-club-networks-work.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on ClubGG Clubs.
 

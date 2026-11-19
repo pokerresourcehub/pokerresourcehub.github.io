@@ -20,7 +20,7 @@ clubgg Independent educational Q&A. Last updated 2026-07-19.
 
 - Do not join groups based only on hype or vague screenshots.
 - Do not ignore local laws, platform rules, or session boundary and player-safeguard limits.
-- Do not treat any private club as guaranteed results.
+- Do not treat any private club as a source of certain results.
 
 ## Source guide
 

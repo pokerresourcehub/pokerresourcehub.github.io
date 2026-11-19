@@ -3,7 +3,7 @@
 > Educational wiki pages for private poker club safety, club ID checklists, and beginner poker learning paths.
 
 Canonical: https://pokerresourcehub.github.io/wiki/
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 Structured resource pages for private poker club safety, app club IDs, and beginner learning paths.
 

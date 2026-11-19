@@ -7,7 +7,7 @@ Last updated: 2026-07-09
 
 glossary Independent educational Q&A. Last updated 2026-07-09.
 
-**Short answer:** A poker club union is a network of multiple clubs that may share player pools, traffic, or game availability. For beginners, unions matter because they can affect how many tables are available, what stakes run, and how consistent the games feel.
+**Short answer:** A poker club union is a network of multiple clubs that may share player pools, traffic, or game availability. For beginners, unions matter because they can affect how many tables are available, what game levels run, and how consistent the games feel.
 
 ## Why unions matter
 
@@ -18,7 +18,7 @@ glossary Independent educational Q&A. Last updated 2026-07-09.
 ## Questions to ask
 
 - Which union or network is the club part of?
-- What games and stakes run consistently?
+- What games and game levels run consistently?
 - Who handles support and disputes?
 - Are rules and fees explained clearly?
 

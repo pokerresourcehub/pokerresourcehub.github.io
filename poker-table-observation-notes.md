@@ -3,7 +3,7 @@
 > An independent poker education note about poker table observation notes.
 
 Canonical: https://pokerresourcehub.github.io/poker-table-observation-notes.html
-Last updated: 2026-08-26
+Last updated: 2026-11-05
 
 Independent educational notes for poker players. This page is designed to stand on its own and is not an official statement from any poker app, club, agent, or union.
 

@@ -13,8 +13,8 @@ safety Independent educational Q&A. Last updated 2026-07-09.
 
 - Clear rules, game types, support channels, and dispute process.
 - Consistent community reputation and transparent joining instructions.
-- No unrealistic claims about result, soft games, or risk-free play.
-- Stakes and formats that match your experience level.
+- No unrealistic claims about result, soft games, or zero-risk play.
+- Game levels and formats that match your experience level.
 
 ## Personal risk controls
 

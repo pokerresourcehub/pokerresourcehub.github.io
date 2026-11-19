@@ -3,13 +3,13 @@
 > A concise resource note about MALIBU SUNSETS CLUB with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/malibu-sunsets-club.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
 ## Quick overview
 
-MALIBU SUNSETS CLUB ID: 1695011REF ID: 2772166 UNION 40,000+ PLAYER POOL 24/7 GAMES 20+ TABLES GAMES AVAILABLE NO LIMIT HOLDEM MIN STAKES: $0.10/$0.20 MAX STAKES: $5.00/$10.00 POT LIMIT OMAHA MIN STAKES: $0.20/$0.40 MAX STAKES: $10.00/$20.00 OPEN FACE CHINESE MIN BET: $1 MAX BET: $20 TOURNAMENTS AVAILABLE NO LIMIT HOLDEMTOURNAMENTS MIN PRIZE: $2,000 GUARANTEED MAX PRIZE: [&hellip;]
+MALIBU SUNSETS CLUB · ID: 1695011 · REF ID: 2772166 · UNION · 40,000+ PLAYER POOL · 24/7 GAMES · 20+ TABLES · GAMES: NO LIMIT HOLDEM, POT LIMIT OMAHA, OPEN FACE CHINESE · TOURNAMENTS AVAILABLE.
 
 ## What to check before acting
 

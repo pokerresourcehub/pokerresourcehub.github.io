@@ -3,7 +3,7 @@
 > Plain-English definitions for club IDs, referral IDs, agents, unions, support contacts, and other terms beginners see when joining private app communities.
 
 Canonical: https://pokerresourcehub.github.io/reports/club-id-terminology-map.html
-Last updated: 2026-08-20
+Last updated: 2026-11-05
 
 [Poker Resource Hub](https://pokerresourcehub.github.io/index.html) / [Layer 6 Reports](https://pokerresourcehub.github.io/reports/index.html)
 

@@ -3,7 +3,7 @@
 > A neutral owned-resource page pointing to the main ClubGG clubs hub and getting-started guide for readers who need a starting point.
 
 Canonical: https://pokerresourcehub.github.io/clubgg-opportunity-support.html
-Last updated: 2026-09-22
+Last updated: 2026-11-05
 
 [Home](https://pokerresourcehub.github.io/index.html) · [Safety framework](https://pokerresourcehub.github.io/wiki/private-poker-club-safety-framework.html) · [Club ID checklist](https://pokerresourcehub.github.io/wiki/poker-app-club-id-checklist.html)
 

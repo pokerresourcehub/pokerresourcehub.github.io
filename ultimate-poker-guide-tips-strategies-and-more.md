@@ -3,7 +3,7 @@
 > A concise resource note about Ultimate Poker Guide: Tips, Strategies, and More with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/ultimate-poker-guide-tips-strategies-and-more.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 

@@ -3,7 +3,7 @@
 > A small collection of useful poker study, directory, and reference links maintained by Poker Resource Hub.
 
 Canonical: https://pokerresourcehub.github.io/poker-resource-links.html
-Last updated: 2026-08-06
+Last updated: 2026-11-05
 
 This page is a small, manually maintained list of poker study, reference, and directory resources. It is intended as a low-key resource page, not a ranking list or endorsement page.
 

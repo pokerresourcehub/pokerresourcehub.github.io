@@ -3,13 +3,13 @@
 > A concise resource note about SPLASH MOUNTAIN with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/splash-mountain.html
-Last updated: 2026-07-28
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on ClubGG Clubs.
 
 ## Quick overview
 
-SPLASH MOUNTAIN CLUB ID: 267491REF ID: 1068-6260 UNION 20,000+ PLAYER POOL 24/7 GAMES 50+ TABLES GAMES AVAILABLE NO LIMIT HOLDEM MIN STAKES: 0.10/0.20 MAX STAKES: 5.00/10.00 POT LIMIT OMAHA MIN STAKES: 0.20/0.40 MAX STAKES: 10.00/20.00 OPEN FACE CHINESE MIN BET: 1 MAX BET: 20 JOIN NOW Message us on Telegram @pokerclubscore 1 Install the ClubGG [&hellip;]
+SPLASH MOUNTAIN · ID: 267491 · REF ID: 1068-6260 · UNION · 20,000+ PLAYER POOL · 24/7 GAMES · 50+ TABLES · GAMES: NO LIMIT HOLDEM, POT LIMIT OMAHA, OPEN FACE CHINESE · JOIN NOW: Message us on Telegram @pokerclubscore.
 
 ## What to check before acting
 

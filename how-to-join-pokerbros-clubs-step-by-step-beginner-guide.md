@@ -3,7 +3,7 @@
 > A concise resource note about How to Join PokerBros Clubs: Step-by-Step Beginner Guide with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/how-to-join-pokerbros-clubs-step-by-step-beginner-guide.html
-Last updated: 2026-07-31
+Last updated: 2026-11-05
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 

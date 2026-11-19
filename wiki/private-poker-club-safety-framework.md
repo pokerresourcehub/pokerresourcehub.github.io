@@ -17,7 +17,7 @@ A practical framework for evaluating private poker clubs before joining.
 
 ## Evaluate the playing environment
 
-- Look for games and stakes that match your experience level.
+- Look for games and game levels that match your experience level.
 - Ask how disputes, technical problems, and support requests are handled.
 - Prefer communities that communicate rules clearly before you join.
 
