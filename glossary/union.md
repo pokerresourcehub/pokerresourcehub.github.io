@@ -3,9 +3,9 @@
 > A union is a network of clubs that may share traffic, games, and player pools. Bigger networks can offer more games, but still require safety checks.
 
 Canonical: https://pokerresourcehub.github.io/glossary/union.html
-Last updated: 2026-07-09
+Last updated: 2026-12-01
 
-glossary Last updated 2026-07-09.
+glossary Last updated 2026-12-01.
 
 **Definition:** A union is a network of clubs that may share traffic, games, and player pools. Bigger networks can offer more games, but still require safety checks.
 
@@ -79,3 +79,20 @@ A practical habit is to use a three-column note: term, current meaning, verifica
 - Does the next action improve clarity rather than create pressure?
 
 Pages in this hub are intended to support that slower, clearer process. They should help readers understand language, compare sources, and build better review routines without relying on hype or unsupported claims.
+
+## Union: how I read one before I trust it
+
+When I first saw the word "union" in a poker app context, I assumed it meant a single big room. Over time I learned to treat it as an umbrella: a collection of connected clubs that share tables and traffic while keeping their own entry points. That distinction changes how I evaluate any invitation, because the club ID I am handed usually points to one club inside the larger network, not to the union as a whole.
+
+The first question I ask is which club I am actually joining. A union name tells me the network; a club name and ID tell me the specific room. If a message only gives me a union name and a vague instruction, I slow down until I can pin down the club, its rules, and its support path. A network can look active while the individual club I would join is quiet or poorly documented.
+
+### What a union does and does not guarantee
+
+- A union can mean more tables and longer hours, because several clubs feed one shared pool.
+- It does not mean every member club shares the same rules, schedule, or support quality.
+- Entry still happens through a specific club ID or referral path, not a generic union link.
+- Support questions may route differently depending on which club you joined.
+
+### How I keep my notes straight
+
+I keep one line per union I look at: the union name, the club name I expect, the club ID I was given, where the rules are posted, and who I contact with questions. That single line prevents the most common mistake I see — treating a union name as if it were a club, and a club as if it were a guarantee of anything. The network is only as clear as the specific club behind it.

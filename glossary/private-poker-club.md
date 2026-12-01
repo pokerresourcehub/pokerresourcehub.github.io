@@ -3,9 +3,9 @@
 > A private poker club is a community-run club or group inside a poker app with its own rules, schedules, support, and joining process.
 
 Canonical: https://pokerresourcehub.github.io/glossary/private-poker-club.html
-Last updated: 2026-07-09
+Last updated: 2026-12-01
 
-glossary Last updated 2026-07-09.
+glossary Last updated 2026-12-01.
 
 **Definition:** A private poker club is a community-run club or group inside a poker app with its own rules, schedules, support, and joining process.
 
@@ -79,3 +79,21 @@ A practical habit is to use a three-column note: term, current meaning, verifica
 - Does the next action improve clarity rather than create pressure?
 
 Pages in this hub are intended to support that slower, clearer process. They should help readers understand language, compare sources, and build better review routines without relying on hype or unsupported claims.
+
+## Private poker club: how I evaluate one before joining
+
+A private poker club is not one thing. It can be a small group of regulars running a few tables, or a large community with its own schedule, rules, and support staff. Because the label covers so much ground, I never treat "private club" as a signal of quality by itself. What matters is whether the specific club I am looking at is run in a way I can verify before I commit any time to it.
+
+The first thing I check is whether the club is reachable through a clear entry point — usually a club ID plus the right app. After that I look for the three things that separate a well-documented club from a vague one: written rules I can read, a schedule that matches what I was told, and a support path that does not depend on one person being online. If any of those three is missing, I treat the club as unverified until I find it.
+
+### The questions I ask every time
+
+- Which app does the club run on, and what is the exact club ID?
+- Where are the rules posted, and can I read them before joining?
+- Who handles support, and is there a backup if that person is away?
+- Does the schedule match what the invitation claimed?
+- Is the person inviting me rushing me, or can I take my time?
+
+None of this is about distrusting people. It is about treating a private club the way I would treat any new community I am considering: confirm the basics, read the rules, start slowly, and keep notes. A club that welcomes those steps is usually easier to evaluate than one that pressures me to skip them.
+
+I also try to remember that a club's public description and its day-to-day reality can drift apart, especially as membership changes over time. A short re-check now and then — does the schedule still hold, are the rules still posted, is the same support contact still reachable — costs little and keeps an earlier decision honest. When something no longer matches, that is a reason to ask questions again, not to ignore the mismatch.

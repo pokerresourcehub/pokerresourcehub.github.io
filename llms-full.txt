@@ -1,7 +1,7 @@
 # Poker Resource Hub - full content
 
 > Independent educational resource for private poker-club questions, app comparisons, safety checklists, club IDs, support/rules, and poker study workflows.
-Generated: 2026-11-18
+Generated: 2026-12-01
 
 ---
 <!-- source: https://pokerresourcehub.github.io/about-clubgg.html -->
@@ -909,7 +909,7 @@ Pages in this hub are intended to support that slower, clearer process. They sho
 > Definitions for private poker club terms including club ID, referral ID, agent, union, session plan, hand history, and HUD stats.
 
 Canonical: https://pokerresourcehub.github.io/glossary/
-Last updated: 2026-11-05
+Last updated: 2026-11-18
 
 Plain-English definitions for private poker club terms used in PokerBros, ClubGG, and beginner poker strategy research.
 
@@ -1044,9 +1044,9 @@ Pages in this hub are intended to support that slower, clearer process. They sho
 > A private poker club is a community-run club or group inside a poker app with its own rules, schedules, support, and joining process.
 
 Canonical: https://pokerresourcehub.github.io/glossary/private-poker-club.html
-Last updated: 2026-07-09
+Last updated: 2026-12-01
 
-glossary Last updated 2026-07-09.
+glossary Last updated 2026-12-01.
 
 **Definition:** A private poker club is a community-run club or group inside a poker app with its own rules, schedules, support, and joining process.
 
@@ -1120,6 +1120,24 @@ A practical habit is to use a three-column note: term, current meaning, verifica
 - Does the next action improve clarity rather than create pressure?
 
 Pages in this hub are intended to support that slower, clearer process. They should help readers understand language, compare sources, and build better review routines without relying on hype or unsupported claims.
+
+## Private poker club: how I evaluate one before joining
+
+A private poker club is not one thing. It can be a small group of regulars running a few tables, or a large community with its own schedule, rules, and support staff. Because the label covers so much ground, I never treat "private club" as a signal of quality by itself. What matters is whether the specific club I am looking at is run in a way I can verify before I commit any time to it.
+
+The first thing I check is whether the club is reachable through a clear entry point — usually a club ID plus the right app. After that I look for the three things that separate a well-documented club from a vague one: written rules I can read, a schedule that matches what I was told, and a support path that does not depend on one person being online. If any of those three is missing, I treat the club as unverified until I find it.
+
+### The questions I ask every time
+
+- Which app does the club run on, and what is the exact club ID?
+- Where are the rules posted, and can I read them before joining?
+- Who handles support, and is there a backup if that person is away?
+- Does the schedule match what the invitation claimed?
+- Is the person inviting me rushing me, or can I take my time?
+
+None of this is about distrusting people. It is about treating a private club the way I would treat any new community I am considering: confirm the basics, read the rules, start slowly, and keep notes. A club that welcomes those steps is usually easier to evaluate than one that pressures me to skip them.
+
+I also try to remember that a club's public description and its day-to-day reality can drift apart, especially as membership changes over time. A short re-check now and then — does the schedule still hold, are the rules still posted, is the same support contact still reachable — costs little and keeps an earlier decision honest. When something no longer matches, that is a reason to ask questions again, not to ignore the mismatch.
 
 ---
 <!-- source: https://pokerresourcehub.github.io/glossary/referral-id.html -->
@@ -1313,9 +1331,9 @@ Start with the stop rule. It is the easiest part to keep and the part that most 
 > A union is a network of clubs that may share traffic, games, and player pools. Bigger networks can offer more games, but still require safety checks.
 
 Canonical: https://pokerresourcehub.github.io/glossary/union.html
-Last updated: 2026-07-09
+Last updated: 2026-12-01
 
-glossary Last updated 2026-07-09.
+glossary Last updated 2026-12-01.
 
 **Definition:** A union is a network of clubs that may share traffic, games, and player pools. Bigger networks can offer more games, but still require safety checks.
 
@@ -1389,6 +1407,23 @@ A practical habit is to use a three-column note: term, current meaning, verifica
 - Does the next action improve clarity rather than create pressure?
 
 Pages in this hub are intended to support that slower, clearer process. They should help readers understand language, compare sources, and build better review routines without relying on hype or unsupported claims.
+
+## Union: how I read one before I trust it
+
+When I first saw the word "union" in a poker app context, I assumed it meant a single big room. Over time I learned to treat it as an umbrella: a collection of connected clubs that share tables and traffic while keeping their own entry points. That distinction changes how I evaluate any invitation, because the club ID I am handed usually points to one club inside the larger network, not to the union as a whole.
+
+The first question I ask is which club I am actually joining. A union name tells me the network; a club name and ID tell me the specific room. If a message only gives me a union name and a vague instruction, I slow down until I can pin down the club, its rules, and its support path. A network can look active while the individual club I would join is quiet or poorly documented.
+
+### What a union does and does not guarantee
+
+- A union can mean more tables and longer hours, because several clubs feed one shared pool.
+- It does not mean every member club shares the same rules, schedule, or support quality.
+- Entry still happens through a specific club ID or referral path, not a generic union link.
+- Support questions may route differently depending on which club you joined.
+
+### How I keep my notes straight
+
+I keep one line per union I look at: the union name, the club name I expect, the club ID I was given, where the rules are posted, and who I contact with questions. That single line prevents the most common mistake I see — treating a union name as if it were a club, and a club as if it were a guarantee of anything. The network is only as clear as the specific club behind it.
 
 ---
 <!-- source: https://pokerresourcehub.github.io/guides-game-strategy.html -->
@@ -1705,7 +1740,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about MALIBU SUNSETS CLUB with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/malibu-sunsets-club.html
-Last updated: 2026-11-05
+Last updated: 2026-11-18
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
@@ -3258,7 +3293,7 @@ Best use: compare communities on observable details, not slogans or assumptions.
 > A question-led index that maps common beginner questions to the right type of owned resource, checklist, glossary page, or comparison guide.
 
 Canonical: https://pokerresourcehub.github.io/reports/beginner-question-index.html
-Last updated: 2026-11-05
+Last updated: 2026-11-18
 
 [Poker Resource Hub](https://pokerresourcehub.github.io/index.html) / [Layer 6 Reports](https://pokerresourcehub.github.io/reports/index.html)
 
@@ -3345,7 +3380,7 @@ Use this index as a routing tool. It is intentionally conservative and avoids su
 > Plain-English definitions for club IDs, referral IDs, agents, unions, support contacts, and other terms beginners see when joining private app communities.
 
 Canonical: https://pokerresourcehub.github.io/reports/club-id-terminology-map.html
-Last updated: 2026-11-05
+Last updated: 2026-11-18
 
 [Poker Resource Hub](https://pokerresourcehub.github.io/index.html) / [Layer 6 Reports](https://pokerresourcehub.github.io/reports/index.html)
 
@@ -3405,7 +3440,7 @@ Practical rule: treat every term as a clue to verify, not as a shortcut around v
 > Original owned frameworks, scorecards, terminology maps, and comparison resources for private poker app community research.
 
 Canonical: https://pokerresourcehub.github.io/reports/
-Last updated: 2026-11-05
+Last updated: 2026-11-18
 
 [Poker Resource Hub](https://pokerresourcehub.github.io/index.html) / [Layer 6 Reports](https://pokerresourcehub.github.io/reports/index.html)
 
@@ -3565,7 +3600,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about SPLASH MOUNTAIN with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/splash-mountain.html
-Last updated: 2026-11-05
+Last updated: 2026-11-18
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on ClubGG Clubs.
 
@@ -3591,7 +3626,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about TEMPORAL TILT with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/temporal-tilt.html
-Last updated: 2026-11-05
+Last updated: 2026-11-18
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on ClubGG Clubs.
 
@@ -3643,7 +3678,7 @@ Published as a resource citation. No gambling outcome is promised or guaranteed.
 > A concise resource note about THE FLYING DUTCHMAN CLUB with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/the-flying-dutchman-club.html
-Last updated: 2026-11-05
+Last updated: 2026-11-18
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 
