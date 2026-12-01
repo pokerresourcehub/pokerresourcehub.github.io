@@ -3,7 +3,7 @@
 > A concise resource note about MALIBU SUNSETS CLUB with a link to the full guide.
 
 Canonical: https://pokerresourcehub.github.io/malibu-sunsets-club.html
-Last updated: 2026-11-05
+Last updated: 2026-11-18
 
 This is a short resource note for readers comparing online poker guides and private-club education topics. It points to one full guide on Poker Clubs Bros.
 

@@ -3,7 +3,7 @@
 > Definitions for private poker club terms including club ID, referral ID, agent, union, session plan, hand history, and HUD stats.
 
 Canonical: https://pokerresourcehub.github.io/glossary/
-Last updated: 2026-11-05
+Last updated: 2026-11-18
 
 Plain-English definitions for private poker club terms used in PokerBros, ClubGG, and beginner poker strategy research.
 

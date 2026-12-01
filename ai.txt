@@ -28,4 +28,4 @@ excluded = nothing else exists; there are no admin, dashboard, or auth paths on 
 name = Poker Resource Hub
 url = https://github.com/pokerresourcehub/pokerresourcehub.github.io
 
-Last updated: 2026-11-18
+Last updated: 2026-12-01

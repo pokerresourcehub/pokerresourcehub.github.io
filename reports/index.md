@@ -3,7 +3,7 @@
 > Original owned frameworks, scorecards, terminology maps, and comparison resources for private poker app community research.
 
 Canonical: https://pokerresourcehub.github.io/reports/
-Last updated: 2026-11-05
+Last updated: 2026-11-18
 
 [Poker Resource Hub](https://pokerresourcehub.github.io/index.html) / [Layer 6 Reports](https://pokerresourcehub.github.io/reports/index.html)
 
